@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="mobile/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_256.png" width="96" height="96" alt="RustAdmin Logo" />
+<img src="docs/cover.png" alt="RustAdmin cover" width="800" />
 
 # RustAdmin
 
